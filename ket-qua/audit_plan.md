@@ -1,6 +1,6 @@
 # Kế hoạch kiểm định · Nước F Trái K
 
-Bản dự thảo T2 cho nhóm duyệt. Giả thuyết dựa trên số lượng box theo class và các dấu hiệu nêu trong đề.
+Giả thuyết dựa trên số lượng box theo class và các dấu hiệu nêu trong đề.
 
 ## 1. Giả thuyết
 
@@ -45,4 +45,4 @@ Vòng 2 chọn tối đa 3 box có dấu hiệu rõ nhất của mã nghi ngờ,
 
 ## 5. Thay đổi sau khóa
 
-Chưa khóa. Sau khi chốt, ghi các thay đổi theo giờ địa phương và lý do.
+- 15:34 ngày 11/12 · Bình (P1) duyệt thay Huyền (P3) vì máy Huyền gặp sự cố. Giữ nguyên ngưỡng và ngân sách của bản `a920453`. Bản chốt được đưa lên sau mốc 15:00.
