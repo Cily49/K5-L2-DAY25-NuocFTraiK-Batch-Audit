@@ -6,14 +6,14 @@
 
 ## Thành viên
 
-Dùng mã vai P1–P4 trong các nhật ký. Mỗi người tự viết báo cáo cá nhân trong `report/team/`.
+Dùng mã vai P1–P4 trong các nhật ký. Do validator của lớp hiện chỉ nhận MSSV dạng số, cột MSSV ghi 5 số cuối; MSSV đầy đủ được giữ cạnh tên mỗi người. Mỗi người tự viết báo cáo cá nhân trong `report/team/` với cùng mã 5 số cuối ở đầu tên file.
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| 2A202603346 | Lê Tiến Bình | P1 | Giữ `audit_log.csv`, `fix_log.csv` và theo dõi ngân sách 40 lượt soi. Tổng hợp báo cáo lỗi model và ít nhất 3 phiếu lỗi. |
-| 2A202603234 | Chu Tuấn Ngọc | P2 | Viết `batch_checks.py`, chạy báo cáo trước và sau sửa, ghi `script_note.md`. Chạy phép sửa theo bằng chứng nhóm thu được. |
-| 2A202603274 | Trần Thu Huyền | P3 | Phụ trách đo mốc T1 và `prelabel_report.md`. Chốt `audit_plan.md` cùng nhóm, thống nhất mã lỗi và cách ghi bằng chứng. |
-| 2A202603276 | Ninh Hải Nam | P4 | Rút mẫu và điều phối QC, gom `qc.csv`. Chủ trì chốt từng lô trong `decision.md` và `diagnosis.json`. |
+| 03346 | Lê Tiến Bình (MSSV đầy đủ 2A202603346) | P1 | Giữ `audit_log.csv`, `fix_log.csv` và theo dõi ngân sách 40 lượt soi. Tổng hợp báo cáo lỗi model và ít nhất 3 phiếu lỗi. |
+| 03234 | Chu Tuấn Ngọc (MSSV đầy đủ 2A202603234) | P2 | Viết `batch_checks.py`, chạy báo cáo trước và sau sửa, ghi `script_note.md`. Chạy phép sửa theo bằng chứng nhóm thu được. |
+| 03274 | Trần Thu Huyền (MSSV đầy đủ 2A202603274) | P3 | Phụ trách đo mốc T1 và `prelabel_report.md`. Chốt `audit_plan.md` cùng nhóm, thống nhất mã lỗi và cách ghi bằng chứng. |
+| 03276 | Ninh Hải Nam (MSSV đầy đủ 2A202603276) | P4 | Rút mẫu và điều phối QC, gom `qc.csv`. Chủ trì chốt từng lô trong `decision.md` và `diagnosis.json`. |
 
 ## Máy giữ task CVAT
 

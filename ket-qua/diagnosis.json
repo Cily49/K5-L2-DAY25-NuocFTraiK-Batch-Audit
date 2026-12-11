@@ -1,26 +1,68 @@
 {
-  "group": "N03",
+  "group": "NUOCFTRAIK",
   "lots": {
     "lo1": {
       "flag": true,
-      "type": "L-Z",
-      "scope": "Car",
-      "fix": {
-        "dz": -0.2
-      },
-      "evidence": "median_base_car -1.52 so với -1.74 (n=31); soi 3 box: cả 3 lơ lửng",
-      "verdict": "Release",
-      "root_cause": "model",
-      "opened": 7,
-      "final_file": "lo1_fixed.json"
+      "type": "L-XY",
+      "scope": "Pedestrian (cờ batch); mẫu QC gồm Car/Cyclist",
+      "fix": {},
+      "evidence": "batch_report_sau_sua.json @9273cd1 vẫn bật L-XY cho Pedestrian; QC 11/11 có E6=4/11 (1 nang, 3 chinh), do P1 soi LiDAR top/side, chưa camera/CVAT. Các E6 cạnh cây/tường còn khả năng vật bị che; chưa áp dụng chỉnh sửa.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
     },
     "lo2": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Car",
+      "fix": {},
+      "evidence": "batch_report_sau_sua.json @9273cd1: median_xy_distance 1.234 m, median offset (-0.461,-0.060,0.136) m, n=61; QC 9/9 có 1 E6 chinh, do P1 soi LiDAR, chưa camera/CVAT. Chưa có phép sửa được xác minh; cần kiểm tra nguyên nhân lệch -x trước khi quyết định cuối.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo3": {
       "flag": false,
       "type": "L-NONE",
-      "scope": "",
+      "scope": "E6 false-positive boxes, Car/Cyclist",
       "fix": {},
-      "evidence": "không chỉ số nào vượt ngưỡng; soi 5 box ngẫu nhiên: 0 lỗi chính",
+      "evidence": "Batch audit @9273cd1 không bật cờ cả lô; P2 xác nhận trên snapshot gốc 5/10 mẫu là E6 nang (box ma), 3 E3 nhe, 2 OK (#63). E6 lặp 50% vượt ngưỡng mẫu; chưa có phép sửa đạt. Root cause model là giả thuyết false positive của pre-label, chưa cô lập nguyên nhân.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "Car (E3 kích thước; nghi L-SIZE ngoài batch threshold)",
+      "fix": {},
+      "evidence": "Batch audit sau cùng @9273cd1 không bật cờ L-SIZE. model_defect_report.md ghi Car 0/135 trong Bảng 4.3 và median ba kích thước thấp hơn khoảng 12.3–14.8%. P2 QC snapshot gốc: E3 Car 9/12 (7 nhe, 2 chinh), cùng 3 E6 nang (#63). Rework theo lỗi E3 lặp; cần xử lý và đối chiếu phép đo trước Release.",
+      "verdict": "Rework",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo5": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Pedestrian",
+      "fix": {},
+      "evidence": "batch_report_sau_sua.json @9273cd1 bật L-Z cho Pedestrian; median ground gap +0.494 m (n=10), within-size fraction 0.20. P1 QC 9 mẫu từ snapshot gốc (#66): 7 OK, 1 E6 nhe, 1 E6 chinh; soi LiDAR top/side, không mở CVAT, không xem camera. Cả 9 mẫu là Car/Cyclist, không có Pedestrian, nên chưa xác minh class đang bị flag. Giữ Hold dù gợi ý theo mẫu là Release.",
       "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car, Cyclist, Pedestrian",
+      "fix": {},
+      "evidence": "batch_report_sau_sua.json @9273cd1 bật L-Z trên cả ba class: median ground gap Car +0.518 m (n=117), Cyclist +0.555 m (n=56), Pedestrian +0.873 m (n=5). QC 9/9 có 8 lỗi chính (E2×2, E4×2, E6×2, E7×2), P4 đối chiếu LiDAR và ảnh camera chiếu từ dữ liệu gốc. Audit log ghi 5 lượt CVAT mở; 3 box gốc xác nhận đáy cao. Phép thử dz=-0.44 m bị bác vì hai box sau sửa trỏ sai vị trí; không chấp nhận file sửa.",
+      "verdict": "Rework",
       "root_cause": "quy trình",
       "opened": 5,
       "final_file": ""

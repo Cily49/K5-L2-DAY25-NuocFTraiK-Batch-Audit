@@ -1,1 +1,61 @@
-lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+﻿lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p25,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,chinh,"P1 soi LiDAR top/side: box trên dải tường, không thấy xe; chưa xem camera."
+lo1,s01f59,p8,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E7,nhe,"P1 soi LiDAR: tâm lệch khoảng 0,3–0,4 m theo -y, cùng hướng L-XY; chưa xem camera."
+lo1,s01f59,p11,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 soi LiDAR; box đạt.
+lo1,s01f59,p19,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 soi LiDAR; box đạt.
+lo1,s01f59,p31,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,"P1 soi LiDAR: cụm điểm dạng cây trong box; chưa xem camera, vật có thể bị che."
+lo1,s03f49,p30,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,chinh,"P1 soi LiDAR: cụm dạng cột/cây gần 2,5 m; chưa xem camera, vật có thể bị che."
+lo1,s04f15,p1,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 soi LiDAR; box đạt.
+lo1,s04f15,p18,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 soi LiDAR; box đạt.
+lo1,s05f39,p10,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E7,nhe,"P1 soi LiDAR: điểm thưa, sai lệch nhẹ; chưa xem camera, độ tin cậy thấp."
+lo1,s05f39,p17,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 soi LiDAR; box đạt.
+lo1,s05f39,p23,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,chinh,"P1 soi LiDAR: box trên hàng rào; cụm cách 2,3 m có thể là vật thật, chưa xem camera."
+lo2,s01f44,p20,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s01f44,p27,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s01f44,p31,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s02f22,p11,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,chinh,"P1 soi LiDAR: box gần trống, có thể vật bị che; chưa xem camera."
+lo2,s02f22,p16,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s02f22,p17,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s04f12,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s04f12,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 soi LiDAR; box đạt.
+lo2,s05f28,p16,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nhe,"P1 soi LiDAR: điểm thưa, nghi box rỗng; chưa xem camera."
+lo3,s01f33,p13,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo3,s01f33,p20,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo3,s01f33,p26,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo3,s03f14,p13,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo3,s03f14,p14,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo3,s03f14,p16,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo3,s04f59,p5,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"P2 xác nhận hình học trùng bản gốc (#63)."
+lo3,s04f59,p12,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"P2 xác nhận hình học trùng bản gốc (#63)."
+lo3,s05f12,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo3,s05f12,p19,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo4,s02f06,p17,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo4,s02f27,p6,Cyclist,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo4,s02f27,p15,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo4,s02f27,p24,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo4,s03f52,p8,Cyclist,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo4,s03f52,p9,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo4,s03f52,p11,Cyclist,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E6,nang,"P2 xác nhận box ma trên snapshot gốc (#63)."
+lo4,s03f52,p38,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo4,s04f07,p2,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,chinh,"P2 đối chiếu kích thước theo Bảng 4.3; mức chinh (#63)."
+lo4,s04f07,p17,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo4,s04f27,p9,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,chinh,"P2 đối chiếu kích thước theo Bảng 4.3; mức chinh (#63)."
+lo4,s05f09,p22,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P2,E3,nhe,"P2 đối chiếu kích thước theo Bảng 4.3; mức nhe (#63)."
+lo5,s01f18,p6,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Xe khớp box."
+lo5,s01f18,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,nhe,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Điểm chỉ ở đầu gần, phần lớn box trống; có thể bị che."
+lo5,s01f40,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Một mặt hông xe khớp mép box; điểm thưa nên chưa chắc."
+lo5,s02f33,p12,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Mặt xe khớp đầu box."
+lo5,s02f33,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Xe khớp box."
+lo5,s04f13,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Mặt xe khớp đầu box."
+lo5,s04f13,p12,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Xe rõ, box ôm khít."
+lo5,s05f19,p17,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Xe khớp box."
+lo5,s05f19,p19,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,"P1 soi LiDAR top/side; không mở CVAT, không xem camera. Box nằm trên hàng rào/thực vật, không thấy dáng người và xe."
+lo6,s01f43,p11,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,OK,,Ảnh cam01 và LiDAR: box trúng sedan trắng phía trước; khung bao tương đối khớp.
+lo6,s01f43,p14,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E4,chinh,"Ảnh cam07 chiếu box lên cụm xe đạp bên lề, không thấy ô tô tại vị trí box; nghi sai class."
+lo6,s01f43,p20,Cyclist,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E7,chinh,"Ảnh cam01 chiếu box vào thân cây/cụm xe đạp; không ôm rõ một người đi xe, tâm box lệch đối tượng quan sát."
+lo6,s01f56,p17,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E2,chinh,Ảnh cam01 cho thấy đáy box cao hơn đáy xe/mặt đường; box chỉ phủ phần trên xe.
+lo6,s02f34,p16,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E2,chinh,Lát chiếu LiDAR và ảnh cam01: đáy box nằm cao trên các điểm mặt đường ở dưới xe.
+lo6,s03f57,p3,Cyclist,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E6,chinh,Ảnh cam07 chiếu box lên cột/biển báo; không thấy cyclist trong box.
+lo6,s03f57,p27,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E7,chinh,"Ảnh cam01: box lệch khỏi phần lớn xe trắng bị xe đen che khuất, chỉ phủ một phần nhỏ phía trên."
+lo6,s03f57,p28,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E6,chinh,Ảnh cam06 chiếu box vào hàng cây/bụi ven đường; không có ô tô tại vị trí box.
+lo6,s05f41,p19,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P4,E4,chinh,Ảnh cam05 chiếu box lên đầu xe buýt; class Car không đúng với vật thể quan sát.
