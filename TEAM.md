@@ -2,7 +2,7 @@
 
 - Nhóm: Nước F Trái K
 - Lớp: L2
-- Mã nhóm dùng đặt tên task CVAT: chờ xác nhận
+- Mã nhóm dùng đặt tên task CVAT: `NUOCFTRAIK`
 
 ## Thành viên
 
