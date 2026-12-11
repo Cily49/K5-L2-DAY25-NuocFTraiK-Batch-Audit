@@ -1,1 +1,12 @@
 lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f59,p1,Cyclist,1,P1,N,E7,chinh,lo,N,"T4_NUMERIC ứng viên: 108 điểm trong box, không vật nào trong 2.5 m, tâm điểm lệch (-0.19,+0.25) m cùng hướng vectơ lô (-0.175,+0.226); range 18.2 m; chờ mở CVAT"
+lo1,s05f39,p40,Cyclist,1,P1,N,E7,chinh,lo,N,"T4_NUMERIC ứng viên: 68 điểm trong box, không vật nào trong 2.5 m, tâm điểm lệch (-0.17,+0.23) m cùng hướng vectơ lô (-0.175,+0.226); range 17.3 m; chờ mở CVAT"
+lo1,s03f21,p26,Cyclist,1,P1,N,E7,chinh,lo,N,"T4_NUMERIC ứng viên: 64 điểm trong box, không vật nào trong 2.5 m, tâm điểm lệch (-0.21,+0.31) m cùng hướng vectơ lô (-0.175,+0.226); range 27.5 m; chờ mở CVAT"
+lo2,s01f44,p30,Car,1,P1,N,E7,chinh,lo,N,"script đo: điểm xe chỉ chiếm nửa dọc box (u -0.19..+2.27 / ±2.27), tâm điểm lệch (-1.58,+0.66) m; nghi L-XY theo -x"
+lo2,s02f22,p4,Car,1,P1,N,E7,chinh,lo,N,"script đo: điểm xe chỉ chiếm nửa dọc box (u -2.35..-0.11 / ±2.33), tâm điểm lệch (-1.87,+0.30) m; nghi L-XY theo -x"
+lo2,s05f28,p4,Car,1,P1,N,E7,chinh,lo,N,"script đo: tâm điểm lệch (-0.98,-1.07) m; box cao 2.24 m > điểm 1.80 m, đáy dưới mặt đất 0.32 m (thêm E3/E2?)"
+lo6,s02f34,p7,Car,2,P4,Y,E2,nang,lo,N,"T4_CVAT_CONFIRMED #26 (task 27/job 28): đáy cao rõ so mặt đường, box ôm vật chưa khít vài chỗ; script đáy − mặt đất +0.518 m; pp_id 253"
+lo6,s03f57,p24,Cyclist,2,P4,Y,E2,nang,lo,N,"T4_CVAT_CONFIRMED #26: đáy cao rõ so mặt đường; script +0.537 m; pp_id 207"
+lo6,s01f43,p1,Pedestrian,2,P4,Y,E2,nang,lo,N,"T4_CVAT_CONFIRMED #26: đáy cao rõ; script +0.873 m; pp_id 578; Pedestrian chưa sửa đồng loạt vì s04f47/p10 gap -0.032 m"
+lo6,s01f56,p34,Car,3,P4,Y,E7,chinh,le,N,"T4_CVAT_CONFIRMED #30 (task thử 28/job 29, bản hạ -0.44 m Car/Cyclist): box sau sửa không chứa vật, trỏ sai vị trí; class đúng; pp_id 107. Bản sửa classwise bị bác (#31)"
+lo6,s05f41,p4,Cyclist,3,P4,Y,E7,chinh,le,N,"T4_CVAT_CONFIRMED #30: box sau sửa không chứa vật, trỏ sai vị trí; class đúng; pp_id 864. Bản sửa classwise bị bác (#31)"
