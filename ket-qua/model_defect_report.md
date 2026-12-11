@@ -55,7 +55,7 @@ Ba lô có dấu hiệu lỗi cả lô rõ bằng số: **lo6** đáy box nổi 
 
 - lo1, lo2, lo4 chưa có lượt mở CVAT thật; kết luận các lô này mới dựa trên số đo script.
 - lo6: phép hạ z đồng loạt bị bác vì làm lệch box lẻ; chưa có phép sửa thay thế.
-- Chưa quét E5 (thiếu box) và E4 (sai class): script không đo được, cần mắt người.
+- Chưa quét E5 (thiếu box): script không đo được, cần mắt người. E4 (sai class) mới thấy qua QC T6: lo6 2/9 box mẫu (P4, đối chiếu camera); QC lo1/lo2 (P1, chỉ LiDAR) chưa thấy E4 nhưng không xem camera nên chưa loại trừ.
 - L-YAW chỉ đo Cyclist so Car gần nhất; chưa đo hướng Car.
 - Pedestrian lo5 (+0,49 m, n=10) và lo6 (n=5) ít mẫu, chưa đủ để kết luận lỗi cả lô.
 - Bus lo2 (n=2) và Truck (n=8) quá ít để đánh giá.
