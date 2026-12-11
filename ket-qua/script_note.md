@@ -17,6 +17,8 @@ Script đo theo từng class trong bán kính ngang 50 m. Báo cáo JSON ghi s�
 
 Kiểm thử trên sáu lô giả lập cho bốn cờ đúng loại ở bốn lô lỗi, hai lô còn lại không có cờ. Khi dùng bản đã sửa, cả sáu lô hết cờ.
 
+Ở lượt chạy T3, cờ L-XY của Pedestrian lo1 dựa trên 7 box có đủ điểm, nên cần xem footprint trước khi kết luận. Car lo4 có 0/135 box nằm trọn trong Bảng 4.3. Ba cạnh trung vị là 3,540 × 1,486 × 1,274 m, thấp hơn lô đối chiếu lần lượt khoảng 12,3%, 14,4% và 14,8%. Quy tắc L-SIZE không phát cờ vì chưa vượt ngưỡng 15%. Dùng lượt mở box theo kế hoạch để xác minh dấu hiệu này.
+
 Cần đối chiếu trên CVAT trước khi ghi nhận cảnh báo nhầm hoặc bỏ sót của từng lô. Mép dốc, vỉa hè hoặc vòng điểm quá thưa làm phép đo mặt đất yếu. Điểm chỉ hiện ở một mặt xe có thể kéo lệch trọng tâm LiDAR. Cyclist và Car có thể đi ngược chiều thật. Đổi hướng Cyclist chỉ sau khi kiểm tra ảnh camera ít nhất hai lần theo hướng dẫn T3.
 
 Script chưa đo được thiếu box, sai class và đánh dấu che khuất. Cờ E6 chỉ cho biết hộp ít điểm, có thể do vật ở xa hoặc bị che. Xác minh các trường hợp này bằng lượt mở đã phân bổ trong kế hoạch. Sau khi thử sửa, chạy lại cùng script với `--fixed` và mở ít nhất hai box khác của lô đã sửa để kiểm tra.

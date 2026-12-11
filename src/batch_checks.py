@@ -340,7 +340,7 @@ def main():
     args.out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if args.flags:
         with args.flags.open("w", newline="", encoding="utf-8") as handle:
-            writer = csv.writer(handle)
+            writer = csv.writer(handle, lineterminator="\n")
             writer.writerow(("lot", "frame", "box_id", "class", "code", "rule"))
             writer.writerows(flags)
     print("lot | class | n | l | w | h | trong_bang_4_3 | base")
